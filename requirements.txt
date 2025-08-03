@@ -1,0 +1,5 @@
+flask
+torch
+yfinance
+scikit-learn
+numpy
